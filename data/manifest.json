@@ -1,10 +1,10 @@
 {
   "schemaVersion": 5,
   "modelVersion": "2026.ppr.4000",
-  "generatedAt": "2026-12-31T15:59:22.403677+00:00",
+  "generatedAt": "2027-01-01T16:20:07.996521+00:00",
   "season": 2026,
   "week": 17,
-  "playerCount": 424,
+  "playerCount": 428,
   "weekCount": 18,
   "sampleCount": 600,
   "quantScale": 0.25,
@@ -53,19 +53,19 @@
   "files": {
     "players": {
       "path": "players.json",
-      "bytes": 1334483,
-      "sha256": "db7415d9e6644d3561a241f15f980785b13e9e2780145a7fd343a359eeb2e9a4"
+      "bytes": 1345961,
+      "sha256": "68ac9735d16113fe08c0c92e1cd5eaff5973d5af15b8af24e17cd6d7ad832c80"
     },
     "samples": {
       "path": "samples.bin",
-      "bytes": 45792000,
-      "sha256": "7cea982200184adedc04856015c2001d2f9875d5de6426ddda473ede258310b2"
+      "bytes": 46224000,
+      "sha256": "cd7280bb4752afb7abac0a99beff42cb989c583c45549d4be324a19d082b98eb"
     },
     "samplesCompressed": {
       "path": "samples.bin.z",
       "encoding": "deflate",
-      "bytes": 6726972,
-      "sha256": "9bb4d1bcd0ac60aee8c0f383bf37171983e4885c8099f2fe53af3fc3c0bea429"
+      "bytes": 6801573,
+      "sha256": "567d6f99f4dc4ee0d411a9f6eaa19156b8bc807a171cb5b50527b317ca91c610"
     }
   }
 }
